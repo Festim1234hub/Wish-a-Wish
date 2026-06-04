@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wish a Wish – Halal Shawarma | Sacramento, CA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-w">W</div>
+        <div class="logo-text-block">
+          <span class="logo-main">Wish a Wish</span>
+          <span class="logo-sub">Halal Shawarma</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"        class="nav-link active">Home</a></li>
+        <li><a href="#about"       class="nav-link">About</a></li>
+        <li><a href="#menu"        class="nav-link">Menu</a></li>
+        <li><a href="#gallery"     class="nav-link">Gallery</a></li>
+        <li><a href="#contact"     class="nav-link">Contact</a></li>
+        <li><a href="#reservation" class="nav-link btn-reserve">Reserve a Table</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-badge">✦ 100% Halal Certified · Sacramento, CA ✦</p>
+      <h1 class="hero-title">Charcoal Grilled.<br /><em>Wish-Level Good.</em></h1>
+      <p class="hero-sub">Authentic halal shawarma, golden charcoal chicken, fresh salads — crafted daily at 5800 Madison Ave, Sacramento.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">See Our Menu</a>
+        <a href="tel:2792295395" class="btn btn-outline">📞 (279) 229-5395</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ STATS BAR ═══════════ -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat">
+        <span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span>
+        <p>Happy Customers Daily</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="6">0</span><span class="stat-plus">+</span>
+        <p>Signature Items</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="5">0</span><span class="stat-plus"> ★</span>
+        <p>Average Rating</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+        <p>Halal Certified</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-main">
+            <img src="images/food_spread.jpg" alt="Wish a Wish real food spread" loading="lazy" />
+          </div>
+          <div class="img-secondary">
+            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&q=80" alt="Shawarma wrap" loading="lazy" />
+          </div>
+          <div class="about-badge-img">
+            <span>Halal</span>
+            <strong>✓</strong>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Sacramento's Finest<br /><em>Halal Shawarma</em></h2>
+          <p class="about-desc">At Wish a Wish, every plate starts with a simple wish — to give you the most flavorful, freshest halal meal possible. Located at 5800 Madison Ave in Sacramento, we specialize in golden charcoal-grilled chicken, juicy burgers, and our signature cashew chicken.</p>
+          <p class="about-desc">Everything is made to order, cooked over real charcoal, and served with crispy fries and soda — because you deserve a full meal, not just a dish.</p>
+          <div class="about-features">
+            <div class="feature">
+              <span class="feature-icon">🔥</span>
+              <div><h4>Charcoal Grilled</h4><p>Real charcoal, real flavor</p></div>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">✅</span>
+              <div><h4>100% Halal</h4><p>Certified halal ingredients</p></div>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">🥗</span>
+              <div><h4>Fresh Daily</h4><p>Made to order every time</p></div>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">🚗</span>
+              <div><h4>Delivery Available</h4><p>DoorDash & Uber Eats</p></div>
+            </div>
+          </div>
+          <a href="#menu" class="btn btn-primary">View Full Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MENU ═══════════ -->
+  <section id="menu" class="menu section">
+    <div class="container">
+      <p class="section-label">What We Serve</p>
+      <h2 class="section-title">Our <em>Menu</em></h2>
+      <p class="section-sub">Every item comes with crispy fries &amp; soda. Made fresh, grilled to order.</p>
+
+      <div class="product-grid">
+
+        <!-- 1 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600&q=90" alt="Golden Charcoal Chicken" loading="lazy" />
+            <span class="product-badge best">Best Seller</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Golden Charcoal Chicken</h3>
+              <span class="product-price">$16</span>
+            </div>
+            <p>1 lb golden charcoal-grilled chicken served with crispy fries &amp; soda</p>
+            <div class="product-includes">
+              <span>🍟 Fries</span><span>🥤 Soda</span><span>🔥 Charcoal</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=90" alt="Cashew Chicken" loading="lazy" />
+            <span class="product-badge special">Specialty</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Cashew Chicken</h3>
+              <span class="product-price">$16</span>
+            </div>
+            <p>1 lb tender chicken with roasted cashews served with crispy fries &amp; soda</p>
+            <div class="product-includes">
+              <span>🍟 Fries</span><span>🥤 Soda</span><span>🥜 Cashews</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=90" alt="Beef Burger" loading="lazy" />
+            <span class="product-badge popular">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Beef Burger</h3>
+              <span class="product-price">$12</span>
+            </div>
+            <p>1/4 lb homemade beef burger with tomato &amp; onion, fries &amp; soda</p>
+            <div class="product-includes">
+              <span>🍟 Fries</span><span>🥤 Soda</span><span>🍅 Fresh</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=90" alt="Chicken Burger" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Chicken Burger</h3>
+              <span class="product-price">$10</span>
+            </div>
+            <p>1/4 lb grilled chicken burger with tomato &amp; onion, fries &amp; soda</p>
+            <div class="product-includes">
+              <span>🍟 Fries</span><span>🥤 Soda</span><span>🍗 Grilled</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=90" alt="Golden Chicken Salad" loading="lazy" />
+            <span class="product-badge healthy">Healthy</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Golden Chicken Salad</h3>
+              <span class="product-price">$12</span>
+            </div>
+            <p>Fresh salad with grilled chicken, corn, chickpeas, almonds &amp; ranch</p>
+            <div class="product-includes">
+              <span>🌽 Corn</span><span>🥜 Almonds</span><span>🥗 Ranch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&q=90" alt="Golden Charcoal Wings" loading="lazy" />
+            <span class="product-badge best">Must Try</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Golden Charcoal Wings</h3>
+              <span class="product-price">$13</span>
+            </div>
+            <p>10 charcoal-grilled wings served with crispy fries &amp; soda</p>
+            <div class="product-includes">
+              <span>🍟 Fries</span><span>🥤 Soda</span><span>🔥 x10 Wings</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-order-cta">
+        <p>Ready to order?</p>
+        <div class="order-now-btns">
+          <a href="https://www.doordash.com/search/store/wish%20a%20wish%20sacramento" target="_blank" class="btn btn-primary">Order on DoorDash</a>
+          <a href="https://www.ubereats.com/store/wish-a-wish-5800-madison-avenue/sl1DqUuvUaKr0JPJMhWoLQ" target="_blank" class="btn btn-outline">Order on Uber Eats</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GALLERY ═══════════ -->
+  <section id="gallery" class="gallery section">
+    <div class="container">
+      <p class="section-label">A Visual Feast</p>
+      <h2 class="section-title">From Our <em>Kitchen</em></h2>
+      <div class="gallery-grid">
+        <div class="gallery-item g-tall" data-src="images/food_spread.jpg">
+          <img src="images/food_spread.jpg" alt="Wish a Wish food spread" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=85" alt="Beef Burger" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&q=85" alt="Golden Charcoal Wings" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item g-wide" data-src="images/storefront.jpg">
+          <img src="images/storefront.jpg" alt="Wish a Wish storefront" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=85" alt="Golden Chicken Salad" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=85" alt="Chicken Burger" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="images/storefront.jpg">
+          <img src="images/storefront.jpg" alt="Wish a Wish storefront" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=85" alt="Food platter" loading="lazy" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lb-close" id="lbClose">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev">&#8249;</button>
+    <img id="lbImg" src="" alt="" />
+    <button class="lb-nav lb-next" id="lbNext">&#8250;</button>
+  </div>
+
+  <!-- ═══════════ REVIEWS ═══════════ -->
+  <section class="reviews section">
+    <div class="container">
+      <p class="section-label">What People Say</p>
+      <h2 class="section-title">Guest <em>Reviews</em></h2>
+      <div class="reviews-track-wrapper">
+        <div class="reviews-track" id="reviewsTrack">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Ordered the Golden Grilled Chicken Meal and it was perfectly cooked with real charcoal flavor. Comes with fries and soda — amazing value. Will definitely be ordering again!"</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=3" alt="Mohammed A." /><div><strong>Mohammed A.</strong><span>Uber Eats · March 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Charcoal Beef Burger Meal is absolutely delicious! Fresh beef, great toppings, crispy fries and a cold soda. Best halal burger spot on Madison Ave."</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=7" alt="Jessica R." /><div><strong>Jessica R.</strong><span>Google Maps · Feb 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Tried the Cashew Chicken Meal — the combination of tender chicken and roasted cashews is unlike anything else in Sacramento. Unique, flavorful, and filling."</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=9" alt="Omar K." /><div><strong>Omar K.</strong><span>Google Maps · Jan 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Golden Wings Meal (10 pcs) is insane! Real charcoal-grilled wings, super crispy and smoky. Comes with fries and soda. This is my go-to late night halal spot!"</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=11" alt="Tariq S." /><div><strong>Tariq S.</strong><span>Uber Eats · April 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Grilled Chicken Salad is so fresh — grilled chicken, corn, chickpeas, almonds and ranch. Perfect healthy halal meal. Open super late on weekends which is a huge plus!"</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=13" alt="Amira H." /><div><strong>Amira H.</strong><span>Google Maps · March 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Charcoal Chicken Sandwich Meal at $13 is unbeatable. Soft bread, juicy charcoal chicken, comes with fries and a drink. Discovered this gem and now I order every week."</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=17" alt="David L." /><div><strong>David L.</strong><span>Uber Eats · May 2026</span></div></div>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Ordered the Golden Grilled Chicken Meal and it was perfectly cooked with real charcoal flavor. Comes with fries and soda — amazing value. Will definitely be ordering again!"</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=3" alt="Mohammed A." /><div><strong>Mohammed A.</strong><span>Uber Eats · March 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Charcoal Beef Burger Meal is absolutely delicious! Fresh beef, great toppings, crispy fries and a cold soda. Best halal burger spot on Madison Ave."</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=7" alt="Jessica R." /><div><strong>Jessica R.</strong><span>Google Maps · Feb 2026</span></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Tried the Cashew Chicken Meal — the combination of tender chicken and roasted cashews is unlike anything else in Sacramento. Unique, flavorful, and filling."</p>
+            <div class="reviewer"><img src="https://i.pravatar.cc/48?img=9" alt="Omar K." /><div><strong>Omar K.</strong><span>Google Maps · Jan 2026</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ RESERVATION ═══════════ -->
+  <section id="reservation" class="reservation section">
+    <div class="container">
+      <div class="reservation-grid">
+        <div class="reservation-info">
+          <p class="section-label">Book a Table</p>
+          <h2 class="section-title">Reserve Your <em>Spot</em></h2>
+          <p>Join us for a great halal meal at 5800 Madison Ave. Call ahead or reserve online — we'll have your table ready.</p>
+          <div class="res-details">
+            <div class="res-detail">
+              <span class="res-icon">🕐</span>
+              <div>
+                <h4>Opening Hours</h4>
+                <p>Mon – Thu: 11:00 AM – 9:30 PM</p>
+                <p>Friday: 11:00 AM – 3:00 AM</p>
+                <p>Saturday: 12:00 PM – 3:00 AM</p>
+                <p>Sunday: Closed</p>
+              </div>
+            </div>
+            <div class="res-detail">
+              <span class="res-icon">📍</span>
+              <div>
+                <h4>Location</h4>
+                <p>5800 Madison Ave<br/>Sacramento, CA 95841</p>
+              </div>
+            </div>
+            <div class="res-detail">
+              <span class="res-icon">📞</span>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:2792295395" style="color:var(--gold)">(279) 229-5395</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="reservation-form" id="reservationForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" placeholder="Your name" required />
+              <span class="field-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="resPhone">Phone Number</label>
+              <input type="tel" id="resPhone" placeholder="(xxx) xxx-xxxx" required />
+              <span class="field-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" required />
+              <span class="field-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="resTime">Time</label>
+              <select id="resTime" required>
+                <option value="">Select time</option>
+                <option>11:00 AM</option><option>11:30 AM</option>
+                <option>12:00 PM</option><option>12:30 PM</option>
+                <option>1:00 PM</option><option>1:30 PM</option>
+                <option>2:00 PM</option><option>5:00 PM</option>
+                <option>5:30 PM</option><option>6:00 PM</option>
+                <option>6:30 PM</option><option>7:00 PM</option>
+                <option>7:30 PM</option><option>8:00 PM</option>
+                <option>8:30 PM</option><option>9:00 PM</option>
+              </select>
+              <span class="field-error"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Number of Guests</label>
+            <div class="guests-selector">
+              <button type="button" class="guest-btn" id="guestMinus">−</button>
+              <span id="guestCount">2</span>
+              <button type="button" class="guest-btn" id="guestPlus">+</button>
+              <span class="guest-label">Guests</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="resNotes">Special Requests (Optional)</label>
+            <textarea id="resNotes" placeholder="Allergies, celebrations, dietary needs..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          <div id="resSuccess" class="res-success hidden">
+            <span>✓</span> Your table is reserved! We'll confirm via phone shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-title">Contact <em>Us</em></h2>
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <span class="cc-icon">📍</span>
+            <h4>Address</h4>
+            <p>5800 Madison Ave<br/>Sacramento, CA 95841</p>
+            <a href="https://maps.app.goo.gl/8byidKqgCVBwtLS86" target="_blank" class="cc-link">Get Directions →</a>
+          </div>
+          <div class="contact-card">
+            <span class="cc-icon">📞</span>
+            <h4>Phone</h4>
+            <p>(279) 229-5395</p>
+            <a href="tel:2792295395" class="cc-link">Call Us →</a>
+          </div>
+          <div class="contact-card">
+            <span class="cc-icon">🕐</span>
+            <h4>Hours</h4>
+            <p>Mon–Thu: 11am–9:30pm<br/>Friday: 11am–3:00am<br/>Saturday: 12pm–3:00am<br/>Sunday: Closed</p>
+          </div>
+          <div class="contact-card">
+            <span class="cc-icon">🛵</span>
+            <h4>Order Online</h4>
+            <p>Available on Uber Eats &amp; DoorDash for fast delivery</p>
+            <div class="cc-order-links">
+              <a href="https://www.ubereats.com/store/wish-a-wish-5800-madison-avenue/sl1DqUuvUaKr0JPJMhWoLQ" target="_blank" class="cc-link">Uber Eats →</a>
+              <a href="https://www.doordash.com/search/store/wish%20a%20wish%20sacramento" target="_blank" class="cc-link">DoorDash →</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3118!2d-121.3292757!3d38.6598555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809adf162dc840d5%3A0xd4a57f82364d1b52!2sWish%20a%20wish!5e0!3m2!1sen!2sus!4v1686000000000!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Wish a Wish – 5800 Madison Ave Sacramento"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="logo">
+              <div class="logo-w">W</div>
+              <div class="logo-text-block">
+                <span class="logo-main">Wish a Wish</span>
+                <span class="logo-sub">Halal Shawarma</span>
+              </div>
+            </a>
+            <p>Authentic halal shawarma and charcoal-grilled specialties served fresh daily at 5800 Madison Ave, Sacramento.</p>
+            <div class="footer-delivery-links">
+              <a href="https://www.ubereats.com/store/wish-a-wish-5800-madison-avenue/sl1DqUuvUaKr0JPJMhWoLQ" target="_blank" class="btn btn-primary" style="font-size:.82rem;padding:10px 20px">Order on Uber Eats</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#menu">Our Menu</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#reservation">Reservations</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Hours</h5>
+            <ul class="hours-list">
+              <li><span>Mon – Thu</span><span>11am – 9:30pm</span></li>
+              <li><span>Friday</span><span>11am – 3:00am</span></li>
+              <li><span>Saturday</span><span>12pm – 3:00am</span></li>
+              <li><span>Sunday</span><span>Closed</span></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+              <li style="color:var(--muted);font-size:.87rem;line-height:1.7">5800 Madison Ave<br/>Sacramento, CA 95841</li>
+              <li style="margin-top:10px"><a href="tel:2792295395" style="color:var(--gold);font-size:.87rem">(279) 229-5395</a></li>
+            </ul>
+            <p class="footer-halal" style="margin-top:20px"><span>✅</span> 100% Halal Certified</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Wish a Wish – Halal Shawarma. All rights reserved.</p>
+        <p>5800 Madison Ave, Sacramento, CA 95841</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

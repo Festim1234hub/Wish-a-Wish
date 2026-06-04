@@ -1,0 +1,13 @@
+crop_menu.py
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+unnamed.jpg
+unnamed (1).jpg
+images/golden_charcoal_chicken.jpg
+images/cashew_chicken.jpg
+images/beef_burger.jpg
+images/chicken_burger.jpg
+images/golden_chicken_salad.jpg
+images/golden_charcoal_wings.jpg
